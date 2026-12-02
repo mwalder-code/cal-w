@@ -1,2 +1,2 @@
 # cal-w
-calendar
+cal
